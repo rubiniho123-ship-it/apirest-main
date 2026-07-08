@@ -1,0 +1,8 @@
+{
+    "Item": true,
+    "Document": true,
+    "User": true,
+    "Catalog": true,
+    "Establishment": true,
+    "Purchase": true
+}
